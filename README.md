@@ -1,3 +1,7 @@
+> **Fork note (azjhf-dev, 2026-12-07):** forked from [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG), pinned to upstream commit `7dca319` (main, pushed 2026-12-01). Upstream was at 3,487 stars / 263 forks at fork time. Sync with upstream before building.
+
+---
+
 <div align="center">
 
 <img src="assets/logo.png" width="40%" alt="Baidu Inc." />
